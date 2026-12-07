@@ -1,0 +1,10 @@
+# kết quả chạy trên từng máy (sao lưu riêng, không đưa lên git)
+experiments/settings.json
+experiments/*/results/
+experiments/*/qtables/
+experiments/tuning/baseline.json
+experiments/tuning/baseline_initial.json
+__pycache__/
+*.pyc
+experiments/tuning/selected_params.json
+experiments/training/final_tables.json

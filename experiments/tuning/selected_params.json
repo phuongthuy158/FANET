@@ -1,0 +1,23 @@
+{
+  "params": {
+    "letLow": 3,
+    "letHigh": 8,
+    "letMax": 15,
+    "congThr": 0.5,
+    "rGoal": 10,
+    "w1": 1,
+    "w2": 2,
+    "w3": 1.5,
+    "cHop": 0.1,
+    "alpha": 0.1,
+    "gamma": 0.8,
+    "initPen": 0.5,
+    "qInit": "zero",
+    "alphaMode": "visit",
+    "eps0": 0.3,
+    "epsDecay": 0.98
+  },
+  "E": 60,
+  "trainTime": 100,
+  "note": "Bo tham so chon o nhanh 1 (tuning). Nhanh 2 (training) doc file nay."
+}

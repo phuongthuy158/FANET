@@ -1,0 +1,33 @@
+{
+  "ns3": "~/fanet/ns-3.36.1",
+  "workers": 8,
+  "E": 60,
+  "trainTime": 100,
+  "evalTime": 300,
+  "reps": 3,
+  "evalSeeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "phase0Episodes": 150,
+  "phase0EvalEvery": 10,
+  "phase0Seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "epsMin": 0.02,
+  "epsDecay": 0.98,
+  "nNodes": 30,
+  "speed": 20
+}
