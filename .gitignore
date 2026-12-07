@@ -8,3 +8,4 @@ __pycache__/
 *.pyc
 experiments/tuning/selected_params.json
 experiments/training/final_tables.json
+anim/

@@ -2,7 +2,7 @@
 # anim.sh — chạy một lần mô phỏng ngắn và ghi file XML để xem UAV bay bằng NetAnim.
 # Chỉ để xem/chụp hình, không ảnh hưởng gì đến kết quả chọn tham số.
 #
-# Dùng: bash scripts/anim.sh [QROUTING|AODV|OLSR] [thời gian (s), mặc định 60] [file bảng Q]
+# Dùng: bash scripts/anim.sh [QROUTING|AODV|OLSR|OLSR_FAST] [thời gian (s), mặc định 60] [file bảng Q]
 #   bash scripts/anim.sh                          # Q-routing, bảng Q = 0 (chưa học)
 #   bash scripts/anim.sh QROUTING 60 duong/dan/q.csv   # Q-routing với bảng Q đã học
 #   bash scripts/anim.sh AODV
